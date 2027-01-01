@@ -10,7 +10,7 @@ source:
   sha256: ba4c9c1271ba746582a5b823bdaca31d423a4200489fc452acfd52f3d5073612
 
 build:
-  number: 0
+  number: 1
   skip: win
 
 requirements:
